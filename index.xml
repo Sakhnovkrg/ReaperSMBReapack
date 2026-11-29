@@ -12,6 +12,26 @@ REQUIRES ReaImGui (install "ReaImGui: ReaScript binding for Dear ImGui" via ReaP
 After install, restart REAPER. The action "SMB: Toggle media browser" appears in the Actions list.]]></description>
         <link rel="website" href="https://dsgdnb.com/reaper-media-browser">DsgDnB</link>
       </metadata>
+      <version name="0.7.0" author="DsgDnB" time="2026-11-29T00:00:00Z">
+<changelog><![CDATA[
+- MIDI preview through an instrument: selecting a .mid plays it through the track whose instrument window is open, or the selected track with an instrument. Click the piano roll to play from there; Pitch transposes live, Rate, Loop and Skip silence work as for audio.
+- Search query language: -word to exclude, a | b for either, ( ) to group, "snare roll" for a phrase, plus in:folder, ext:wav and bpm:120 / bpm:120-130 / bpm:>140. Full syntax in Help.
+- Saved searches: Save keeps the current query as a coloured pill above the list. Click to run, drag to reorder, right-click to rename, recolour, update or delete.
+- New "Waveforms in list" option (Settings › Layout): a small waveform next to every file in the tree, search and stash, with Normalize and Spectral modes.
+- The stash now works like search: the same search box, query syntax, saved-search pills and All / Audio / MIDI filter.
+- Random history: right-click the dice for Back, Forward and the last picks.
+- New "Play selection when drawn" option (Settings › Misc, on by default): turn it off so drawing a selection doesn't start playback.
+- The waveform dims under the mouse, so the playhead and the selection stand out.
+- Clicking into a search box selects the whole query, so a new search is just typed over it.
+- Fixed the browser vanishing when its docker collapsed; this replaces the automatic undock from 0.6.0 ("SMB: Undock window" is still there).
+- Docked behind another tab, the toggle action now brings SMB forward instead of closing it (Windows).
+- Fixed duplicate search results (and arrow keys looping) when one added folder sits inside another.
+]]></changelog>
+        <source platform="win64" file="reaper_smb.dll">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.0/reaper_smb-x64.dll</source>
+        <source platform="darwin-arm64" file="reaper_smb.dylib">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.0/reaper_smb-arm64.dylib</source>
+        <source platform="darwin64" file="reaper_smb.dylib">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.0/reaper_smb-x86_64.dylib</source>
+        <source platform="linux64" file="reaper_smb.so">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.0/reaper_smb-x64.so</source>
+      </version>
       <version name="0.6.0" author="DsgDnB" time="2026-11-27T00:00:00Z">
 <changelog><![CDATA[
 - Drag a fragment out of the waveform: select a region and drag from inside it to drop just that slice into the project or a sampler.
