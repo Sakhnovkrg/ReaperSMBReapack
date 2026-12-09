@@ -12,6 +12,17 @@ REQUIRES ReaImGui (install "ReaImGui: ReaScript binding for Dear ImGui" via ReaP
 After install, restart REAPER. The action "SMB: Toggle media browser" appears in the Actions list.]]></description>
         <link rel="website" href="https://dsgdnb.com/reaper-media-browser">DsgDnB</link>
       </metadata>
+      <version name="0.7.1" author="DsgDnB" time="2026-12-09T00:00:00Z">
+<changelog><![CDATA[
+- New "Space stops the preview first" option (Settings › Misc, off by default): Space goes straight to the project again, as before 0.6.0.
+- Dimming the waveform on hover is now an option (Settings › Misc › Dim waveform on hover), off by default.
+- Fixed the folder tree scrolling itself back after opening a folder, so the wheel couldn't move it away or reach the bottom.
+]]></changelog>
+        <source platform="win64" file="reaper_smb.dll">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.1/reaper_smb-x64.dll</source>
+        <source platform="darwin-arm64" file="reaper_smb.dylib">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.1/reaper_smb-arm64.dylib</source>
+        <source platform="darwin64" file="reaper_smb.dylib">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.1/reaper_smb-x86_64.dylib</source>
+        <source platform="linux64" file="reaper_smb.so">https://github.com/sakhnovkrg/ReaperSMBReapack/releases/download/v0.7.1/reaper_smb-x64.so</source>
+      </version>
       <version name="0.7.0" author="DsgDnB" time="2026-11-29T00:00:00Z">
 <changelog><![CDATA[
 - MIDI preview through an instrument: selecting a .mid plays it through the track whose instrument window is open, or the selected track with an instrument. Click the piano roll to play from there; Pitch transposes live, Rate, Loop and Skip silence work as for audio.
